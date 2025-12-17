@@ -128,8 +128,8 @@ export default function Navbar() {
             className="flex items-center space-x-2 text-2xl font-bold text-blue-600 hover:text-blue-700 transition-colors"
           >
             <IoBagOutline className="w-8 h-8" />
-            <span className="hidden sm:inline">E-Commerce</span>
-            <span className="sm:hidden">E-Com</span>
+            <span className="hidden sm:inline">Fruit mStore</span>
+            <span className="sm:hidden">ShopNow</span>
           </Link>
 
           {/* Desktop Navigation */}
